@@ -1,2 +1,2 @@
-# nfilizhak.github.io
+# nfilizak.github.io
 Personal page for N. Filiz Ak
