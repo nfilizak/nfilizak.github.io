@@ -32,6 +32,7 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - tools
 
 # Varsayılanlar: her sayfa "default" şablonunu ve Türkçe dilini kullanır
 defaults:

@@ -300,3 +300,45 @@ a.card .card-link { color: var(--accent); font-weight: 600; margin-top: 12px; di
 .lesson-links a { text-decoration: none; }
 .lesson-links a:hover { text-decoration: underline; }
 .section-lead { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; }
+
+/* ---------- Ders sayfası (Jupyter defteri) ---------- */
+.lesson-title a { color: inherit; text-decoration: none; }
+.lesson-title a:hover { color: var(--accent); text-decoration: underline; }
+.lesson-bar { background: #fff; border-bottom: 1px solid var(--border); padding: 18px 0; }
+.lesson-bar-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.lesson-back { font-weight: 600; text-decoration: none; font-size: .95rem; }
+.lesson-meta { color: var(--muted); font-size: .9rem; margin-top: 2px; }
+.lesson-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.lesson-actions .btn { padding: 8px 16px; font-size: .9rem; }
+
+.notebook { max-width: 900px; padding: 32px 0 48px; }
+.notebook .prompt { display: none; }
+.notebook .text_cell_render h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 8px 0 18px; }
+.notebook .text_cell_render h2 { font-size: 1.55rem; margin: 40px 0 12px; padding-top: 16px; border-top: 1px solid var(--border); }
+.notebook .text_cell_render h3 { font-size: 1.2rem; margin: 24px 0 8px; }
+.notebook .text_cell_render p, .notebook .text_cell_render li { margin-bottom: 10px; }
+.notebook .text_cell_render ul, .notebook .text_cell_render ol { padding-left: 24px; margin-bottom: 12px; }
+.notebook .text_cell_render blockquote { border-left: 4px solid var(--accent); background: var(--accent-2); padding: 10px 16px; margin: 14px 0; border-radius: 0 8px 8px 0; }
+.notebook .text_cell_render table { border-collapse: collapse; margin: 14px 0; font-size: .95rem; }
+.notebook .text_cell_render th, .notebook .text_cell_render td { border: 1px solid var(--border); padding: 6px 12px; text-align: left; }
+.notebook .text_cell_render th { background: var(--accent-2); }
+.notebook details { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin: 12px 0; }
+.notebook details summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.notebook code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; background: #eef1f4; padding: 1px 5px; border-radius: 4px; }
+.notebook .input_area { margin: 14px 0 6px; }
+.notebook .highlight { background: #0f1e33; border-radius: 10px; overflow-x: auto; }
+.notebook .highlight pre { color: #e6edf3; padding: 16px 18px; font-size: .86rem; line-height: 1.55; margin: 0; }
+.notebook .highlight pre code, .notebook .output pre code { background: none; padding: 0; }
+.notebook .output_area pre { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; font-size: .86rem; overflow-x: auto; margin: 4px 0 14px; }
+.notebook .output_png img { max-width: 100%; height: auto; margin: 8px auto 18px; display: block; border-radius: 6px; background: #fff; }
+.notebook table.dataframe { border-collapse: collapse; font-size: .8rem; margin: 6px 0 16px; display: block; overflow-x: auto; }
+.notebook table.dataframe th, .notebook table.dataframe td { border: 1px solid var(--border); padding: 4px 8px; white-space: nowrap; }
+.notebook .output_stderr { display: none; }
+/* Pygments renkleri (koyu kod kutusu) */
+.highlight .k, .highlight .kn, .highlight .kc, .highlight .ow { color: #ff7b72; }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .si, .highlight .sd { color: #a5d6ff; }
+.highlight .c, .highlight .c1, .highlight .cm { color: #8b949e; font-style: italic; }
+.highlight .mi, .highlight .mf { color: #79c0ff; }
+.highlight .nf, .highlight .nc, .highlight .nn { color: #d2a8ff; }
+.highlight .nb, .highlight .bp { color: #ffa657; }
+.highlight .o { color: #ff7b72; }

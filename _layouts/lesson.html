@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{%- assign lang = page.lang | default: "tr" -%}
+{%- assign t = site.data.ui[lang] -%}
+{%- assign L = site.data.lessons -%}
+{%- assign track = L.tracks | where: "id", page.track | first -%}
+{%- if lang == "en" -%}{% assign back = "/teaching/#learn" %}{% assign s_back = "All lessons" %}{% assign s_open = "Open in Colab" %}{% assign s_view = "View on GitHub" %}{% assign s_dl = "Download .ipynb" %}{% assign s_lesson = "Lesson" %}
+{%- else -%}{% assign back = "/tr/egitim/#learn" %}{% assign s_back = "Tüm dersler" %}{% assign s_open = "Colab'da aç" %}{% assign s_view = "GitHub'da gör" %}{% assign s_dl = ".ipynb indir" %}{% assign s_lesson = "Ders" %}{% endif %}
+
+<section class="lesson-bar">
+  <div class="container lesson-bar-inner">
+    <div>
+      <a class="lesson-back" href="{{ back | relative_url }}">← {{ s_back }}</a>
+      <div class="lesson-meta">{{ track[lang].title }} · {{ s_lesson }} {{ page.lesson_n }}</div>
+    </div>
+    <div class="lesson-actions">
+      <a class="btn btn-primary" href="https://colab.research.google.com/github/{{ L.repo }}/blob/main/{{ page.notebook }}" target="_blank" rel="noopener">▶ {{ s_open }}</a>
+      <a class="btn btn-secondary" href="https://github.com/{{ L.repo }}/blob/main/{{ page.notebook }}" target="_blank" rel="noopener">{{ s_view }}</a>
+      <a class="btn btn-secondary" href="https://raw.githubusercontent.com/{{ L.repo }}/main/{{ page.notebook }}" download>{{ s_dl }}</a>
+    </div>
+  </div>
+</section>
+
+<article class="container notebook">
+  {{ content }}
+</article>
+
+<script>
+  window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] } };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>

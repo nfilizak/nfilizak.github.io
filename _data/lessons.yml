@@ -5,6 +5,7 @@
 #   status: live  → Colab ve GitHub düğmeleri görünür
 #   status: soon  → "Yakında" etiketiyle listelenir
 #   notebook: astro-python deposundaki defterin yolu
+#   page: sitedeki ders sayfası (tools/nb2page.py ile oluşturulur)
 
 repo: "nfilizak/astro-python"
 
@@ -27,6 +28,7 @@ lessons:
     n: 1
     status: live
     notebook: "lessons/istatistik/01_hatalar_ve_dagilimlar.ipynb"
+    page: "/tr/dersler/istatistik-1/"
     data: "SDSS DR17"
     tr: { title: "Ölçüm hataları ve dağılımlar", text: "Betimsel istatistik, Poisson gürültüsü, hata yayılımı, Gauss dağılımı, ağırlıklı ortalama ve sigma kırpma." }
     en: { title: "Measurement errors and distributions", text: "Descriptive statistics, Poisson noise, error propagation, the Gaussian, weighted means and sigma clipping." }

@@ -1,8 +1,8 @@
 {%- assign L = site.data.lessons -%}
 {%- if lang == "en" -%}
-  {%- assign s_lesson = "Lesson" -%}{%- assign s_open = "Open in Colab" -%}{%- assign s_view = "View on GitHub" -%}{%- assign s_note = "Lessons are currently in Turkish; English versions will follow." -%}
+  {%- assign s_lesson = "Lesson" -%}{%- assign s_read = "Read the lesson (Turkish)" -%}{%- assign s_open = "Open in Colab" -%}{%- assign s_view = "View on GitHub" -%}{%- assign s_note = "Lessons are currently in Turkish; English versions will follow." -%}
 {%- else -%}
-  {%- assign s_lesson = "Ders" -%}{%- assign s_open = "Colab'da aç" -%}{%- assign s_view = "GitHub'da gör" -%}{%- assign s_note = "" -%}
+  {%- assign s_lesson = "Ders" -%}{%- assign s_read = "Dersi oku" -%}{%- assign s_open = "Colab'da aç" -%}{%- assign s_view = "GitHub'da gör" -%}{%- assign s_note = "" -%}
 {%- endif %}
 {%- if s_note != "" %}<p class="note">{{ s_note }}</p>{% endif %}
 <div class="grid tracks">
@@ -21,10 +21,11 @@
           {%- if ls.data %}<span class="tag">{{ ls.data }}</span>{% endif %}
           {%- if ls.status != "live" %}<span class="badge badge-soon">{{ t.soon }}</span>{% endif %}
         </div>
-        <div class="lesson-title">{{ lsl.title }}</div>
+        <div class="lesson-title">{% if ls.page %}<a href="{{ ls.page | relative_url }}">{{ lsl.title }}</a>{% else %}{{ lsl.title }}{% endif %}</div>
         {%- if lsl.text %}<div class="lesson-text">{{ lsl.text }}</div>{% endif %}
         {%- if ls.status == "live" %}
         <div class="lesson-links">
+          {%- if ls.page %}<a href="{{ ls.page | relative_url }}">📖 {{ s_read }}</a>{% endif %}
           <a href="https://colab.research.google.com/github/{{ L.repo }}/blob/main/{{ ls.notebook }}" target="_blank" rel="noopener">▶ {{ s_open }}</a>
           <a href="https://github.com/{{ L.repo }}/blob/main/{{ ls.notebook }}" target="_blank" rel="noopener">{{ s_view }} ↗</a>
         </div>
