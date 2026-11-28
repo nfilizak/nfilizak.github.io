@@ -1,0 +1,36 @@
+---
+title: Software
+permalink: /en/software/
+alt: /yazilim/
+---
+{%- assign lang = "en" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Scientific software</h1>
+    <p>
+      I develop software to support astronomical research, automate data analysis and promote
+      reproducible science. Projects range from spectroscopic reduction pipelines and orbital
+      modelling tools to machine learning applications and interactive educational resources.
+    </p>
+    <div class="button-group">
+      <a class="btn btn-primary" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">My GitHub ↗</a>
+      <a class="btn btn-secondary" href="https://github.com/agnverse" target="_blank" rel="noopener">AGNverse GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Research software</h2>
+    <p class="section-text">Tools we develop in the {{ site.group.name }} research group.</p>
+    {% include software-cards.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Educational software</h2>
+    {% include project-cards.html %}
+  </div>
+</section>

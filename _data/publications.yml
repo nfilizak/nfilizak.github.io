@@ -1,0 +1,138 @@
+# Seçilmiş yayınlar
+# Yeni yayın eklemek için ilgili gruba aynı biçimde bir blok ekleyin.
+#   group: recent  → son çalışmalar (grubumuzla)
+#   group: first   → birinci yazarlı makaleler
+#   group: key     → seçilmiş ortak yazarlı makaleler
+#   group: survey  → büyük ölçekli gökyüzü taraması (SDSS) yayınları
+#   ads: NASA ADS "bibcode" (makalenin ADS sayfa adresindeki kod)
+
+- group: recent
+  year: 2026
+  title: "Syntriod: a robust initial parameter estimator for radial velocity curve solutions beyond conventional sampling limits"
+  authors: "Barbaros, E., Ak, H., Filiz Ak, N."
+  venue: "Publications of the Astronomical Society of the Pacific, 138"
+
+- group: recent
+  year: 2024
+  title: "Discovery of six low-z, high-luminosity, and high-mass quasars"
+  authors: "Hökelek, S., Kaçan, E. S., Filiz Ak, N."
+  venue: "Publications of the Astronomical Society of the Pacific, 136"
+
+- group: recent
+  year: 2023
+  title: "Makine öğrenmesi ile kuazarların rüzgâr değişimlerinin tahmini"
+  authors: "Hökelek, S., Filiz Ak, N."
+  venue: "Hakemli dergi, cilt 4"
+
+- group: recent
+  year: 2022
+  title: "Rüzgâr yapısı gösteren kuazarların fotometrik incelenmesi – II: parlaklık değişim genliği ve rüzgâr parametreleri arasındaki ilişkiler"
+  authors: "Filiz Ak, N., Sayılı, Ö."
+  venue: "Erciyes Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 38, 568"
+
+- group: recent
+  year: 2022
+  title: "Rüzgâr yapısı gösteren kuazarların fotometrik incelenmesi – I: parlaklık değişim genliği ve fiziksel parametreler arasındaki ilişkiler"
+  authors: "Filiz Ak, N., Sayılı, Ö."
+  venue: "Journal of Advanced Research in Natural and Applied Sciences, 8, 149"
+
+- group: recent
+  year: 2022
+  title: "Kuazarlarda kırmızıya kaymanın belirlenmesi: zFinder"
+  authors: "Kaçan, E. S., Hökelek, S., Filiz Ak, N."
+  venue: "Turkish Journal of Astronomy and Astrophysics, 3, 27"
+
+- group: recent
+  year: 2022
+  title: "RTT-150 TFOSC tayfsal gözlemleri ile keşfedilen kuazarlar"
+  authors: "Hökelek, S., Filiz Ak, N."
+  venue: "Türk Astronomi Derneği, 3, 6"
+
+- group: first
+  year: 2014
+  title: "The dependence of C IV broad absorption line properties on accompanying Si IV and Al III absorption: relating quasar-wind ionization levels, kinematics, and column densities"
+  authors: "Filiz Ak, N., Brandt, W. N., Hall, P. B., Schneider, D. P., Trump, J. R., Anderson, S. F., et al."
+  venue: "The Astrophysical Journal, 791, 88"
+  ads: "2014ApJ...791...88F"
+
+- group: first
+  year: 2013
+  title: "Broad absorption line variability on multi-year timescales in a large quasar sample"
+  authors: "Filiz Ak, N., Brandt, W. N., Hall, P. B., Schneider, D. P., Anderson, S. F., Hamann, F., et al."
+  venue: "The Astrophysical Journal, 777, 168"
+  ads: "2013ApJ...777..168F"
+
+- group: first
+  year: 2012
+  title: "Broad absorption line disappearance on multi-year timescales in a large quasar sample"
+  authors: "Filiz Ak, N., Brandt, W. N., Hall, P. B., Schneider, D. P., Anderson, S. F., Gibson, R. R., et al."
+  venue: "The Astrophysical Journal, 757, 114"
+  ads: "2012ApJ...757..114F"
+
+- group: key
+  year: 2017
+  title: "Rapid BAL variability: re-emerging absorption"
+  authors: "Erakuman, D., Filiz Ak, N."
+  venue: "Frontiers in Astronomy and Space Sciences, 4"
+
+- group: key
+  year: 2016
+  title: "C IV broad absorption line acceleration in Sloan Digital Sky Survey quasars"
+  authors: "Grier, C. J., Brandt, W. N., Hall, P. B., Trump, J. R., Filiz Ak, N., Anderson, S. F., et al."
+  venue: "The Astrophysical Journal, 824, 130"
+  ads: "2016ApJ...824..130G"
+
+- group: key
+  year: 2015
+  title: "The Sloan Digital Sky Survey Reverberation Mapping Project: rapid C IV broad absorption line variability"
+  authors: "Grier, C. J., Hall, P. B., Brandt, W. N., Trump, J. R., Shen, Y., Vivek, M., Filiz Ak, N., et al."
+  venue: "The Astrophysical Journal, 806, 111"
+  ads: "2015ApJ...806..111G"
+
+- group: key
+  year: 2013
+  title: "Broad absorption line quasars with redshifted troughs: high-velocity infall or rotationally dominated outflows?"
+  authors: "Hall, P. B., Brandt, W. N., Petitjean, P., Pâris, I., Filiz Ak, N., Shen, Y., Gibson, R. R., et al."
+  venue: "Monthly Notices of the Royal Astronomical Society, 434, 222"
+  ads: "2013MNRAS.434..222H"
+
+- group: key
+  year: 2010
+  title: "Orbits of six late-type active-chromosphere binaries"
+  authors: "Griffin, R. F., Filiz Ak, N."
+  venue: "Astrophysics and Space Science, 330, 47"
+
+- group: key
+  year: 2008
+  title: "A catalogue of chromospherically active binary stars"
+  authors: "Eker, Z., Filiz Ak, N., Bilir, S., Doğru, D., Tüysüz, M., Soydugan, E., Bakış, H., et al."
+  venue: "Monthly Notices of the Royal Astronomical Society, 389, 1722"
+  ads: "2008MNRAS.389.1722E"
+
+- group: survey
+  year: 2022
+  title: "The seventeenth data release of the Sloan Digital Sky Surveys: complete release of MaNGA, MaStar, and APOGEE-2 data"
+  authors: "Abdurro'uf, Accetta, K., Aerts, C., et al. (SDSS Collaboration)"
+  venue: "The Astrophysical Journal Supplement Series, 259, 35"
+  ads: "2022ApJS..259...35A"
+
+- group: survey
+  year: 2017
+  title: "The Sloan Digital Sky Survey quasar catalog: twelfth data release"
+  authors: "Pâris, I., Petitjean, P., Ross, N. P., Myers, A. D., Aubourg, É., et al."
+  venue: "Astronomy & Astrophysics, 597, A79"
+  ads: "2017A&A...597A..79P"
+
+- group: survey
+  year: 2013
+  title: "The Baryon Oscillation Spectroscopic Survey of SDSS-III"
+  authors: "Dawson, K. S., Schlegel, D. J., Ahn, C. P., Anderson, S. F., Aubourg, É., Bailey, S., et al."
+  venue: "The Astronomical Journal, 145, 10"
+  ads: "2013AJ....145...10D"
+
+- group: survey
+  year: 2012
+  title: "The Sloan Digital Sky Survey quasar catalog: ninth data release"
+  authors: "Pâris, I., Petitjean, P., Aubourg, É., Bailey, S., Ross, N. P., Myers, A. D., Strauss, M. A., et al."
+  venue: "Astronomy & Astrophysics, 548, A66"
+  ads: "2012A&A...548A..66P"

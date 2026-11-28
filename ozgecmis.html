@@ -1,0 +1,24 @@
+---
+title: Özgeçmiş
+permalink: /ozgecmis/
+alt: /en/cv/
+---
+{%- assign lang = "tr" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Özgeçmiş</h1>
+    <p>{{ t.title_academic }} · {{ t.department }}, {{ t.faculty }}, {{ t.university }}</p>
+    <div class="button-group">
+      <a class="btn btn-primary" href="{{ site.author.avesis }}/indir?languageCode=tr" target="_blank" rel="noopener">Özgeçmişi indir (AVESİS)</a>
+      <a class="btn btn-secondary" href="{{ site.author.avesis }}" target="_blank" rel="noopener">AVESİS profili ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% include cv-body.html %}
+    <p class="note">Kaynak: <a href="{{ site.author.avesis }}" target="_blank" rel="noopener">AVESİS</a>, Kasım 2026.</p>
+  </div>
+</section>

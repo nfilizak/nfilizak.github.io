@@ -1,0 +1,46 @@
+# ==========================================================
+#  nfilizak.github.io — site ayarları
+#  Bu dosyayı değiştirince GitHub siteyi birkaç dakikada yeniden derler.
+# ==========================================================
+
+title: "Dr. Nurten Filiz Ak"
+url: "https://nfilizak.github.io"
+baseurl: ""
+
+author:
+  name: "Nurten Filiz Ak"
+  email: "nfak@erciyes.edu.tr"
+  orcid: "0000-0003-3016-5490"
+  scholar: "https://scholar.google.com/citations?user=HhNbf2wAAAAJ"
+  ads: "https://ui.adsabs.harvard.edu/search/q=author%3A%22Filiz%20Ak%2C%20N.%22&sort=date%20desc"
+  github: "nfilizak"
+  linkedin: "https://www.linkedin.com/in/nfilizak/"
+  avesis: "https://avesis.erciyes.edu.tr/nfak"
+  scopus: "https://www.scopus.com/authid/detail.uri?authorId=25629699800"
+  wos: "https://publons.com/researcher/C-9686-2015"
+  yoksis: "https://akademik.yok.gov.tr/academician-details?authorGuidId=365FE8B47F3E1D69"
+
+group:
+  name: "AGNverse"
+  url: "https://agnverse.github.io/"
+
+markdown: kramdown
+
+# Sitede yayımlanmayacak dosyalar
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+
+# Varsayılanlar: her sayfa "default" şablonunu ve Türkçe dilini kullanır
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+      lang: "tr"
+  - scope:
+      path: "en"
+    values:
+      lang: "en"

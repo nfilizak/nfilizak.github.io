@@ -1,0 +1,24 @@
+---
+title: CV
+permalink: /en/cv/
+alt: /ozgecmis/
+---
+{%- assign lang = "en" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Curriculum vitae</h1>
+    <p>{{ t.title_academic }} · {{ t.department }}, {{ t.faculty }}, {{ t.university }}</p>
+    <div class="button-group">
+      <a class="btn btn-primary" href="{{ site.author.avesis }}/indir?languageCode=en" target="_blank" rel="noopener">Download CV (AVESİS)</a>
+      <a class="btn btn-secondary" href="{{ site.author.avesis }}" target="_blank" rel="noopener">AVESİS profile ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% include cv-body.html %}
+    <p class="note">Source: <a href="{{ site.author.avesis }}" target="_blank" rel="noopener">AVESİS</a>, November 2026. Turkish project titles are given in their original language.</p>
+  </div>
+</section>

@@ -1,0 +1,22 @@
+<div class="grid">
+  {%- for p in site.data.projects %}
+  {%- assign pl = p[lang] %}
+  {%- if p.status == "live" %}
+  <a class="card" href="{{ p.url | relative_url }}">
+  {%- else %}
+  <div class="card">
+  {%- endif %}
+    <div class="card-icon" aria-hidden="true">{{ p.icon }}</div>
+    {% if p.status == "live" %}<span class="badge">{{ t.live }}</span>{% else %}<span class="badge badge-soon">{{ t.soon }}</span>{% endif %}
+    <h3>{{ pl.title }}</h3>
+    <p>{{ pl.text }}</p>
+    {%- if p.tags %}
+    <div class="tags">{% for tag in p.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div>
+    {%- endif %}
+  {%- if p.status == "live" %}
+  </a>
+  {%- else %}
+  </div>
+  {%- endif %}
+  {%- endfor %}
+</div>

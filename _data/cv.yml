@@ -1,0 +1,157 @@
+# Özgeçmiş verileri — kaynak: AVESİS (avesis.erciyes.edu.tr/nfak), Kasım 2026
+
+positions:
+  - years: "2018 –"
+    tr: { title: "Dr. Öğr. Üyesi", place: "Erciyes Üniversitesi, Fen Fakültesi, Astronomi ve Uzay Bilimleri Bölümü" }
+    en: { title: "Assistant Professor", place: "Erciyes University, Faculty of Science, Dept. of Astronomy and Space Sciences" }
+  - years: "2015 – 2018"
+    tr: { title: "Yrd. Doç. Dr.", place: "Erciyes Üniversitesi, Fen Fakültesi, Astronomi ve Uzay Bilimleri Bölümü" }
+    en: { title: "Assistant Professor (Yrd. Doç.)", place: "Erciyes University, Faculty of Science, Dept. of Astronomy and Space Sciences" }
+  - years: "2010 – 2014"
+    tr: { title: "Araştırma Görevlisi", place: "Pennsylvania State University, Astronomy & Astrophysics, ABD" }
+    en: { title: "Research Assistant", place: "Pennsylvania State University, Astronomy & Astrophysics, USA" }
+  - years: "2007 – 2015"
+    tr: { title: "Araştırma Görevlisi", place: "Erciyes Üniversitesi, Fen Fakültesi, Astronomi ve Uzay Bilimleri Bölümü" }
+    en: { title: "Research Assistant", place: "Erciyes University, Faculty of Science, Dept. of Astronomy and Space Sciences" }
+
+admin:
+  - years: "2017 – 2019"
+    tr: "Fakülte Yönetim Kurulu Üyesi, Erciyes Üniversitesi"
+    en: "Faculty Board Member, Erciyes University"
+  - years: "2015 – 2019"
+    tr: "Merkez Müdür Yardımcısı, Erciyes Üniversitesi"
+    en: "Deputy Center Director, Erciyes University"
+
+education:
+  - years: "2009 – 2014"
+    tr: { degree: "Doktora", place: "Pennsylvania State University, Astronomy and Astrophysics, ABD" }
+    en: { degree: "PhD", place: "Pennsylvania State University, Astronomy and Astrophysics, USA" }
+    thesis: "Broad Absorption Line Variability on Multi-year Timescales in a Large Quasar Sample (2013)"
+  - years: "2003 – 2006"
+    tr: { degree: "Yüksek Lisans", place: "Çanakkale Onsekiz Mart Üniversitesi, Fizik" }
+    en: { degree: "MSc", place: "Çanakkale Onsekiz Mart University, Physics" }
+    thesis: "Kromosferik Aktif Çift Sistemlerin İzokron Yaşlarının Belirlenmesi (2006)"
+  - years: "1999 – 2003"
+    tr: { degree: "Lisans", place: "Ankara Üniversitesi, Astronomi ve Uzay Bilimleri (yan dal: Matematik)" }
+    en: { degree: "BSc", place: "Ankara University, Astronomy and Space Sciences (minor: Mathematics)" }
+
+projects:
+  - years: "2016 – 2017"
+    title: "J141955.28+522741.4 Kuazarının Geniş Soğurma Çizgilerinin Değişim Karakteristiği"
+    tr: "Erciyes Üniversitesi BAP · Yürütücü"
+    en: "Erciyes University BAP · Principal investigator"
+  - years: "2010 – 2015"
+    title: "Large-scale investigations of quasar winds with the Sloan Digital Sky Survey-III"
+    tr: "Yurt dışı kamu kurumu destekli (Yürütücü: W. N. Brandt) · Araştırmacı"
+    en: "Funded by a public institution abroad (PI: W. N. Brandt) · Researcher"
+  - years: "2009 – 2017"
+    title: "Astronomi ve Uzay Bilimleri Bölümü'nde Optik Teleskop Kurulumu ve Seçilmiş Çift Yıldızların Fotometrik Gözlemleri ve Analizi"
+    tr: "Erciyes Üniversitesi BAP · Araştırmacı"
+    en: "Erciyes University BAP · Researcher"
+  - years: "2009 – 2017"
+    title: "OB Bileşenli Erken Tür Çift Yıldızların Işık Eğrisi Analizi ve Fiziksel Parametrelerinin Belirlenmesi"
+    tr: "Erciyes Üniversitesi BAP · Araştırmacı"
+    en: "Erciyes University BAP · Researcher"
+  - years: "2009 – 2012"
+    title: "Galaksimizdeki Açık Yıldız Kümelerinin CCD Tekniği Kullanılarak UBVRI Gözlemleri"
+    tr: "Erciyes Üniversitesi BAP · Araştırmacı"
+    en: "Erciyes University BAP · Researcher"
+  - years: "2009 – 2012"
+    title: "Algol Benzeri Aktif Kromosferli Çift Yıldız Sistemlerinden IX Per ve BU Cet'in Tayfsal ve Fotometrik İncelenmesi"
+    tr: "Erciyes Üniversitesi BAP · Araştırmacı"
+    en: "Erciyes University BAP · Researcher"
+  - years: "2004 – 2006"
+    title: "Aktif Kromosferli Çift Sistemler Kataloğu"
+    tr: "TÜBİTAK"
+    en: "TÜBİTAK"
+
+awards:
+  - year: "2013"
+    tr: "Zaccheus Daniel Foundation for Astronomical Science Grant — Pennsylvania State University"
+    en: "Zaccheus Daniel Foundation for Astronomical Science Grant — Pennsylvania State University"
+  - year: "2013"
+    tr: "Young SDSS Astronomer Travel Assistance Award — SDSS-III"
+    en: "Young SDSS Astronomer Travel Assistance Award — SDSS-III"
+  - year: "2012"
+    tr: "Zaccheus Daniel Foundation for Astronomical Science Grant — Pennsylvania State University"
+    en: "Zaccheus Daniel Foundation for Astronomical Science Grant — Pennsylvania State University"
+  - year: "2009 – 2010"
+    tr: "Yurt Dışı Araştırma Bursu — YÖK"
+    en: "Overseas Research Scholarship — Council of Higher Education (YÖK)"
+
+memberships:
+  - years: "2014 –"
+    tr: "Sloan Digital Sky Survey-IV (SDSS-IV) iş birliği üyesi"
+    en: "Member, Sloan Digital Sky Survey-IV (SDSS-IV) collaboration"
+  - years: "2010 –"
+    tr: "Sloan Digital Sky Survey-III (SDSS-III) iş birliği üyesi"
+    en: "Member, Sloan Digital Sky Survey-III (SDSS-III) collaboration"
+  - years: "2010 –"
+    tr: "Institute for Gravitation and the Cosmos, Pennsylvania State University"
+    en: "Institute for Gravitation and the Cosmos, Pennsylvania State University"
+
+referee:
+  tr: "Monthly Notices of the Royal Astronomical Society ve The Astrophysical Journal dergilerinde hakemlik (2014 – 2018)."
+  en: "Referee for Monthly Notices of the Royal Astronomical Society and The Astrophysical Journal (2014 – 2018)."
+
+languages:
+  tr: "İngilizce (C1, ileri), İtalyanca (A1+, başlangıç)"
+  en: "English (C1, advanced), Italian (A1+, beginner)"
+
+# Dersler — kaynak: AVESİS özgeçmiş
+courses:
+  undergrad:
+    - "Yıldız Atmosferleri"
+    - "Tayf Bilime Giriş"
+    - "Galaksiler ve Kozmoloji"
+    - "İleri Programlama II"
+    - "Genel Programlamaya Giriş I"
+    - "Görsel Bölge Dışı Astronomi"
+    - "Astronomide Seçme Konular"
+    - "Kariyer Planlama"
+    - "Bitirme Tezi I – II"
+  grad:
+    - "Modern Astrofizik ve Kozmoloji"
+    - "Astronomide Veri Tabanları"
+  courses_en:
+    undergrad:
+      - "Stellar Atmospheres"
+      - "Introduction to Spectroscopy"
+      - "Galaxies and Cosmology"
+      - "Advanced Programming II"
+      - "Introduction to Programming I"
+      - "Non-optical Astronomy"
+      - "Selected Topics in Astronomy"
+      - "Career Planning"
+      - "Graduation Thesis I – II"
+    grad:
+      - "Modern Astrophysics and Cosmology"
+      - "Databases in Astronomy"
+
+# Tamamlanan lisansüstü tezler (danışman)
+theses:
+  - year: "2019"
+    student: "Ö. Sayılı"
+    title: "Geniş Soğurma Çizgili Kuazarların Fotometrik İncelenmesi"
+    tr: "Yüksek Lisans"
+    en: "MSc"
+  - year: "2017"
+    student: "D. Erakuman"
+    title: "J141955.28+522741.4 Kuazarının Geniş Soğurma Çizgilerinin Değişim Karakteristiği"
+    tr: "Yüksek Lisans"
+    en: "MSc"
+
+# Basında
+press:
+  - year: "2016"
+    title: "Record-breaking ultraviolet winds discovered near black hole"
+    tr: "Basın duyurusu (TR: “Karadelikler Etrafında Evrenin En Hızlı Rüzgârları Keşfedildi”)"
+    en: "Press release"
+  - year: "2013"
+    title: "Astronomers Discover New Class of Quasars"
+    tr: "Basın duyurusu"
+    en: "Press release"
+  - year: "2012"
+    title: "Gone with the Wind"
+    tr: "Basın duyurusu"
+    en: "Press release"

@@ -1,0 +1,37 @@
+---
+title: Yazılım
+permalink: /yazilim/
+alt: /en/software/
+---
+{%- assign lang = "tr" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Bilimsel yazılım</h1>
+    <p>
+      Astronomik araştırmaları desteklemek, veri analizini otomatikleştirmek ve tekrarlanabilir
+      bilimi yaygınlaştırmak için yazılım geliştiriyorum. Projeler; tayf indirgeme hatlarından
+      yörünge modelleme araçlarına, makine öğrenmesi uygulamalarından etkileşimli eğitim
+      kaynaklarına uzanıyor.
+    </p>
+    <div class="button-group">
+      <a class="btn btn-primary" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub profilim ↗</a>
+      <a class="btn btn-secondary" href="https://github.com/agnverse" target="_blank" rel="noopener">AGNverse GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Araştırma yazılımları</h2>
+    <p class="section-text">{{ site.group.name }} araştırma grubunda geliştirdiğimiz araçlar.</p>
+    {% include software-cards.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Eğitsel yazılımlar</h2>
+    {% include project-cards.html %}
+  </div>
+</section>

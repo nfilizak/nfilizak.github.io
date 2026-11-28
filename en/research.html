@@ -1,0 +1,41 @@
+---
+title: Research
+permalink: /en/research/
+alt: /arastirma/
+---
+{%- assign lang = "en" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Research</h1>
+    <p>
+      My research aims to understand how supermassive black holes grow, interact with their
+      environments and influence galaxy evolution. I combine observational astronomy,
+      computational methods and data science to study the physical nature of active galactic
+      nuclei and binary stellar systems.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Research areas</h2>
+    {% include research-cards.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Approach</h2>
+    <p class="section-text">
+      I believe modern astronomy advances through the integration of observation, computation and
+      open science. I therefore share the software behind my analyses as open source wherever
+      possible and build reproducible workflows together with my students.
+    </p>
+    <div class="button-group">
+      <a href="{{ '/en/publications/' | relative_url }}" class="btn btn-primary">Publications</a>
+      <a href="{{ '/en/software/' | relative_url }}" class="btn btn-secondary">Software</a>
+      <a href="{{ site.group.url }}" class="btn btn-secondary" target="_blank" rel="noopener">{{ site.group.name }} ↗</a>
+    </div>
+  </div>
+</section>

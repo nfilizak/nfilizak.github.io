@@ -1,0 +1,53 @@
+---
+title: Publications
+permalink: /en/publications/
+alt: /yayinlar/
+---
+{%- assign lang = "en" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Publications</h1>
+    <p>Selected publications are listed below. For a complete and up-to-date list:</p>
+    <div class="button-group">
+      <a class="btn btn-primary" href="{{ site.author.avesis }}/yayinlar" target="_blank" rel="noopener">AVESİS (full list)</a>
+      <a class="btn btn-secondary" href="{{ site.author.ads }}" target="_blank" rel="noopener">NASA ADS</a>
+      <a class="btn btn-secondary" href="{{ site.author.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+      <a class="btn btn-secondary" href="https://orcid.org/{{ site.author.orcid }}" target="_blank" rel="noopener">ORCID</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Recent work</h2>
+    <p class="section-text">Recent work with our research group.</p>
+    {%- assign pub_group = "recent" %}
+    {% include pub-list.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">First-author papers</h2>
+    {%- assign pub_group = "first" %}
+    {% include pub-list.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Selected collaborations</h2>
+    {%- assign pub_group = "key" %}
+    {% include pub-list.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Sloan Digital Sky Survey (SDSS) papers</h2>
+    <p class="section-text">A selection of data-release and catalogue papers I contributed to within the SDSS collaboration.</p>
+    {%- assign pub_group = "survey" %}
+    {% include pub-list.html %}
+  </div>
+</section>

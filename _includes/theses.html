@@ -1,0 +1,8 @@
+<ul class="timeline">
+  {%- for th in site.data.cv.theses %}
+  <li>
+    <span class="tl-years">{{ th.year }}</span>
+    <div><strong>{{ th.title }}</strong><br><span class="muted">{{ th.student }} · {{ th[lang] }}</span></div>
+  </li>
+  {%- endfor %}
+</ul>

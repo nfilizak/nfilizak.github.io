@@ -1,0 +1,19 @@
+# Eğitim projeleri ve öğrenci materyalleri
+# status: soon  → kart "Yakında" etiketiyle görünür, bağlantı verilmez
+# status: live  → kart tıklanabilir olur ve url'ye gider
+#
+# İpucu: Her proje ayrı bir GitHub deposu olabilir. Örneğin "project-orbit"
+# adlı depoda GitHub Pages açılırsa adresi otomatik olarak
+# https://nfilizak.github.io/project-orbit/ olur.
+
+- id: project-orbit
+  icon: "🛰️"
+  status: soon
+  url: "/project-orbit/"
+  tags: ["HTML/JS", "Lise", "Oyun"]
+  tr:
+    title: "PROJECT ORBIT"
+    text: "Lise öğrencileri için tarayıcıda oynanan bir uzay mühendisliği ve keşif simülasyonu. Uzay bilimlerini oynayarak keşfetmeye davet ediyor."
+  en:
+    title: "PROJECT ORBIT"
+    text: "A browser-based space engineering and exploration simulator for high school students, inviting them to discover space science by playing."

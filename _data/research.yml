@@ -1,0 +1,25 @@
+# Araştırma alanları (ana sayfa ve Araştırma sayfasında kullanılır)
+
+- icon: "🌌"
+  tr: { title: "Aktif Galaksi Çekirdekleri", text: "Kuazarların yapısı ve evrimi, değişkenlik, geniş soğurma çizgili (BAL) kuazar rüzgârları, radyo salması, dev radyo kuazarları ve çift süper kütleli kara delik adayları." }
+  en: { title: "Active Galactic Nuclei", text: "Structure and evolution of quasars, variability, broad absorption line (BAL) quasar winds, radio emission, giant radio quasars and candidate binary supermassive black holes." }
+
+- icon: "🔭"
+  tr: { title: "Çok Dalgaboylu Astronomi", text: "Yüksek enerjili astrofiziksel sistemleri anlamak için optik, morötesi, X-ışın ve radyo gözlemleri." }
+  en: { title: "Multi-wavelength Astronomy", text: "Optical, ultraviolet, X-ray and radio observations for understanding energetic astrophysical systems." }
+
+- icon: "📈"
+  tr: { title: "Astroistatistik", text: "İstatistiksel çıkarım, belirsizlik kestirimi, Bayesçi yöntemler ve büyük astronomik veri kümeleri." }
+  en: { title: "Astrostatistics", text: "Statistical inference, uncertainty estimation, Bayesian methods and large astronomical datasets." }
+
+- icon: "🤖"
+  tr: { title: "Makine Öğrenmesi", text: "Astronomik gözlemlerde sınıflandırma, anomali tespiti ve öznitelik çıkarımı." }
+  en: { title: "Machine Learning", text: "Classification, anomaly detection and feature extraction for astronomical observations." }
+
+- icon: "💻"
+  tr: { title: "Bilimsel Programlama", text: "Python, MATLAB ve R ile tekrarlanabilir iş akışları, açık kaynak yazılım ve bilimsel hesaplama." }
+  en: { title: "Scientific Programming", text: "Reproducible workflows, open-source software and scientific computing with Python, MATLAB and R." }
+
+- icon: "✴️"
+  tr: { title: "Çift Yıldız Sistemleri", text: "Çift ve çoklu yıldız sistemlerinde yörünge modellemesi, tayfölçüm ve gözlemsel analiz." }
+  en: { title: "Binary Stellar Systems", text: "Orbital modelling, spectroscopy and observational analysis of binary and multiple stellar systems." }

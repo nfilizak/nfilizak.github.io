@@ -1,0 +1,70 @@
+# Arayüz metinleri (menü, düğmeler, ortak etiketler) — TR / EN
+tr:
+  title_academic: "Dr. Öğr. Üyesi"
+  role: "Astrofizikçi · Bilimsel Programcı · Araştırma Danışmanı"
+  tagline: "Evreni gözlem, hesaplama, istatistik ve merakla anlamaya çalışıyorum."
+  description: "Dr. Nurten Filiz Ak'ın akademik web sayfası: aktif galaksi çekirdekleri, astroistatistik, makine öğrenmesi, bilimsel yazılım ve öğrencilere yönelik eğitim materyalleri."
+  faculty: "Fen Fakültesi"
+  department: "Astronomi ve Uzay Bilimleri Bölümü"
+  university: "Erciyes Üniversitesi"
+  city: "38039 Kayseri, Türkiye"
+  office: "Ofis: A-2K12"
+  skip: "İçeriğe geç"
+  menu: "Menü"
+  lang_switch: "English"
+  lang_code: "EN"
+  group_label: "Araştırma grubumuz"
+  email: "E-posta"
+  profiles: "Profiller"
+  address: "Adres"
+  read_more: "Devamı"
+  all_news: "Tüm haberler"
+  soon: "Yakında"
+  live: "Yayında"
+  updated: "Son güncelleme"
+  not_found_title: "Sayfa bulunamadı"
+  not_found_text: "Aradığınız sayfa taşınmış ya da hiç var olmamış olabilir."
+  back_home: "Ana sayfaya dön"
+  nav:
+    - { title: "Ana Sayfa",  url: "/" }
+    - { title: "Araştırma",  url: "/arastirma/" }
+    - { title: "Yayınlar",   url: "/yayinlar/" }
+    - { title: "Yazılım",    url: "/yazilim/" }
+    - { title: "Eğitim",     url: "/egitim/" }
+    - { title: "Haberler",   url: "/haberler/" }
+    - { title: "Özgeçmiş",   url: "/ozgecmis/" }
+
+en:
+  title_academic: "Assistant Professor"
+  role: "Astrophysicist · Scientific Programmer · Research Mentor"
+  tagline: "Understanding the Universe through observation, computation, statistics and curiosity."
+  description: "Academic website of Dr. Nurten Filiz Ak: active galactic nuclei, astrostatistics, machine learning, scientific software and educational material for students."
+  faculty: "Faculty of Science"
+  department: "Department of Astronomy and Space Sciences"
+  university: "Erciyes University"
+  city: "38039 Kayseri, Türkiye"
+  office: "Office: A-2K12"
+  skip: "Skip to content"
+  menu: "Menu"
+  lang_switch: "Türkçe"
+  lang_code: "TR"
+  group_label: "Our research group"
+  email: "Email"
+  profiles: "Profiles"
+  address: "Address"
+  read_more: "Read more"
+  all_news: "All news"
+  soon: "Coming soon"
+  live: "Live"
+  updated: "Last updated"
+  not_found_title: "Page not found"
+  not_found_text: "The page you are looking for may have moved or never existed."
+  back_home: "Back to home"
+  nav:
+    - { title: "Home",         url: "/en/" }
+    - { title: "Research",     url: "/en/research/" }
+    - { title: "Publications", url: "/en/publications/" }
+    - { title: "Software",     url: "/en/software/" }
+    - { title: "Teaching",     url: "/en/teaching/" }
+    - { title: "News",         url: "/en/news/" }
+    - { title: "CV",           url: "/en/cv/" }

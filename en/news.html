@@ -1,0 +1,20 @@
+---
+title: News
+permalink: /en/news/
+alt: /haberler/
+---
+{%- assign lang = "en" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>News</h1>
+    <p>New papers, projects, courses and events.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {%- assign news_limit = 100 %}
+    {% include news-list.html %}
+  </div>
+</section>

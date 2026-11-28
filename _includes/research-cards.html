@@ -1,0 +1,10 @@
+<div class="grid">
+  {%- for r in site.data.research %}
+  {%- assign rl = r[lang] %}
+  <div class="card">
+    <div class="card-icon" aria-hidden="true">{{ r.icon }}</div>
+    <h3>{{ rl.title }}</h3>
+    <p>{{ rl.text }}</p>
+  </div>
+  {%- endfor %}
+</div>

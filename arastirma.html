@@ -1,0 +1,41 @@
+---
+title: Araştırma
+permalink: /arastirma/
+alt: /en/research/
+---
+{%- assign lang = "tr" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Araştırma</h1>
+    <p>
+      Araştırmalarım; süper kütleli kara deliklerin büyümesini, çevreleriyle etkileşimini ve
+      galaksi evrimine etkisini anlamayı amaçlıyor. Gözlemsel astronomiyi, hesaplamalı
+      yöntemleri ve veri bilimini birleştirerek aktif galaksi çekirdeklerinin ve çift yıldız
+      sistemlerinin fiziksel doğasını inceliyorum.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Araştırma alanları</h2>
+    {% include research-cards.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Yaklaşımım</h2>
+    <p class="section-text">
+      Modern astronominin gözlem, hesaplama ve açık bilimin bir arada yürütülmesiyle ilerlediğine
+      inanıyorum. Bu nedenle analizlerimde kullandığım yazılımları mümkün olduğunca açık kaynak
+      olarak paylaşıyor, öğrencilerle birlikte tekrarlanabilir iş akışları geliştiriyorum.
+    </p>
+    <div class="button-group">
+      <a href="{{ '/yayinlar/' | relative_url }}" class="btn btn-primary">Yayınlar</a>
+      <a href="{{ '/yazilim/' | relative_url }}" class="btn btn-secondary">Yazılım</a>
+      <a href="{{ site.group.url }}" class="btn btn-secondary" target="_blank" rel="noopener">{{ site.group.name }} ↗</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,24 @@
+# Bilimsel yazılımlar
+# Yeni yazılım eklemek için aynı biçimde bir blok ekleyin.
+# "by" alanı: yazılımı geliştiren kişi/grup (isteğe bağlı)
+# "url" isteğe bağlı; yoksa kart bağlantısız görünür
+
+- name: "Syntriod"
+  by: "Barbaros, Ak & Filiz Ak · PASP 2026"
+  tags: ["Python", "Radial velocity", "Binary stars"]
+  tr: "Dikine hız eğrisi çözümleri için, geleneksel örnekleme sınırlarının ötesinde de çalışan sağlam bir başlangıç parametresi kestiricisi."
+  en: "A robust initial-parameter estimator for radial velocity curve solutions, working beyond conventional sampling limits."
+
+- name: "EasyReduct"
+  url: "https://seyithokelek.github.io/projects/EasyReduct/"
+  by: "AGNverse · S. Hökelek"
+  tags: ["Python", "RTT-150 / TFOSC", "Spectroscopy"]
+  tr: "TÜBİTAK Ulusal Gözlemevi RTT-150 teleskobu TFOSC aygıtı gözlemleri için otomatik 2B→1B tayfsal veri indirgeme ve analiz hattı."
+  en: "Automated 2D→1D spectroscopic reduction and analysis pipeline for TFOSC observations at the RTT-150 telescope of the TÜBİTAK National Observatory."
+
+- name: "zFinder"
+  url: "https://seyithokelek.github.io/projects/zFinder/"
+  by: "Kaçan, Hökelek & Filiz Ak · TJAA 2022"
+  tags: ["Python", "Quasar spectra", "Redshift"]
+  tr: "Optik kuazar ve galaksi tayflarında çapraz korelasyon ve emisyon çizgisi modellemesiyle kırmızıya kayma kestirim aracı."
+  en: "Redshift estimation tool for optical quasar and galaxy spectra using cross-correlation and emission-line modelling."

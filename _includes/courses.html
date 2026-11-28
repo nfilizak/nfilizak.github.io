@@ -1,0 +1,13 @@
+{%- if lang == "en" %}{% assign cl = site.data.cv.courses.courses_en %}{% else %}{% assign cl = site.data.cv.courses %}{% endif %}
+<div class="grid grid-2">
+  <div class="card">
+    <div class="card-icon" aria-hidden="true">🪐</div>
+    <h3>{% if lang == "en" %}Undergraduate{% else %}Lisans{% endif %}</h3>
+    <ul class="plain-list">{% for c in cl.undergrad %}<li>{{ c }}</li>{% endfor %}</ul>
+  </div>
+  <div class="card">
+    <div class="card-icon" aria-hidden="true">🔭</div>
+    <h3>{% if lang == "en" %}Graduate{% else %}Lisansüstü{% endif %}</h3>
+    <ul class="plain-list">{% for c in cl.grad %}<li>{{ c }}</li>{% endfor %}</ul>
+  </div>
+</div>

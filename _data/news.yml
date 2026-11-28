@@ -1,0 +1,38 @@
+# Haberler — en yeni en üstte olacak şekilde ekleyin.
+# link isteğe bağlıdır; site içi adres (/egitim/) ya da tam adres (https://...) olabilir.
+
+- date: "2026-11-28"
+  tr:
+    when: "Kasım 2026"
+    title: "Web sayfası yenilendi"
+    text: "Sayfa Türkçe ve İngilizce olarak yeniden düzenlendi. Öğrencilere yönelik eğitim materyalleri ve projeler Eğitim sayfasında toplanacak."
+    link: "/egitim/"
+  en:
+    when: "November 2026"
+    title: "Website relaunched"
+    text: "The site has been rebuilt in Turkish and English. Educational material and projects for students will be collected on the Teaching page."
+    link: "/en/teaching/"
+
+- date: "2026-01-01"
+  tr:
+    when: "2026"
+    title: "Syntriod makalesi PASP'ta yayımlandı"
+    text: "Dikine hız eğrisi çözümleri için geliştirdiğimiz başlangıç parametresi kestiricisi Syntriod, Publications of the Astronomical Society of the Pacific dergisinde yayımlandı (Barbaros, Ak & Filiz Ak)."
+    link: "/yayinlar/"
+  en:
+    when: "2026"
+    title: "Syntriod paper published in PASP"
+    text: "Syntriod, our initial-parameter estimator for radial velocity curve solutions, has been published in the Publications of the Astronomical Society of the Pacific (Barbaros, Ak & Filiz Ak)."
+    link: "/en/publications/"
+
+- date: "2024-11-01"
+  tr:
+    when: "2024"
+    title: "Altı yeni kuazar keşfi"
+    text: "Düşük kırmızıya kaymalı, yüksek ışınımlı ve yüksek kütleli altı kuazarın keşfi PASP'ta yayımlandı (Hökelek, Kaçan & Filiz Ak)."
+    link: "/yayinlar/"
+  en:
+    when: "2024"
+    title: "Six new quasars discovered"
+    text: "The discovery of six low-redshift, high-luminosity and high-mass quasars was published in PASP (Hökelek, Kaçan & Filiz Ak)."
+    link: "/en/publications/"
