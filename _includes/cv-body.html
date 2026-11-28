@@ -1,0 +1,80 @@
+{%- assign cv = site.data.cv -%}
+{%- if lang == "en" -%}
+  {%- assign h_pos = "Academic positions" -%}{%- assign h_edu = "Education" -%}{%- assign h_admin = "Administrative roles" -%}
+  {%- assign h_proj = "Research projects" -%}{%- assign h_aw = "Awards &amp; scholarships" -%}{%- assign h_mem = "Collaborations &amp; memberships" -%}
+  {%- assign h_ref = "Refereeing" -%}{%- assign h_lang = "Languages" -%}{%- assign h_press = "In the press" -%}{%- assign h_th = "Thesis" -%}
+{%- else -%}
+  {%- assign h_pos = "Akademik görevler" -%}{%- assign h_edu = "Eğitim" -%}{%- assign h_admin = "İdari görevler" -%}
+  {%- assign h_proj = "Araştırma projeleri" -%}{%- assign h_aw = "Ödüller ve burslar" -%}{%- assign h_mem = "İş birlikleri ve üyelikler" -%}
+  {%- assign h_ref = "Hakemlik" -%}{%- assign h_lang = "Yabancı dil" -%}{%- assign h_press = "Basında" -%}{%- assign h_th = "Tez" -%}
+{%- endif %}
+
+<div class="card cv-section">
+  <h2>{{ h_pos }}</h2>
+  <ul class="timeline">
+    {%- for x in cv.positions %}{% assign xl = x[lang] %}
+    <li><span class="tl-years">{{ x.years }}</span><div><strong>{{ xl.title }}</strong><br><span class="muted">{{ xl.place }}</span></div></li>
+    {%- endfor %}
+  </ul>
+</div>
+
+<div class="card cv-section">
+  <h2>{{ h_edu }}</h2>
+  <ul class="timeline">
+    {%- for x in cv.education %}{% assign xl = x[lang] %}
+    <li><span class="tl-years">{{ x.years }}</span><div><strong>{{ xl.degree }}</strong> · {{ xl.place }}{% if x.thesis %}<br><em>{{ h_th }}: {{ x.thesis }}</em>{% endif %}</div></li>
+    {%- endfor %}
+  </ul>
+</div>
+
+<div class="card cv-section">
+  <h2>{{ h_proj }}</h2>
+  <ul class="timeline">
+    {%- for x in cv.projects %}
+    <li><span class="tl-years">{{ x.years }}</span><div><strong>{{ x.title }}</strong><br><span class="muted">{{ x[lang] }}</span></div></li>
+    {%- endfor %}
+  </ul>
+</div>
+
+<div class="grid grid-2">
+  <div class="card cv-section">
+    <h2>{{ h_aw }}</h2>
+    <ul class="timeline">
+      {%- for x in cv.awards %}
+      <li><span class="tl-years">{{ x.year }}</span><div>{{ x[lang] }}</div></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="card cv-section">
+    <h2>{{ h_mem }}</h2>
+    <ul class="timeline">
+      {%- for x in cv.memberships %}
+      <li><span class="tl-years">{{ x.years }}</span><div>{{ x[lang] }}</div></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="card cv-section">
+    <h2>{{ h_admin }}</h2>
+    <ul class="timeline">
+      {%- for x in cv.admin %}
+      <li><span class="tl-years">{{ x.years }}</span><div>{{ x[lang] }}</div></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="card cv-section">
+    <h2>{{ h_press }}</h2>
+    <ul class="timeline">
+      {%- for x in cv.press %}
+      <li><span class="tl-years">{{ x.year }}</span><div><strong>{{ x.title }}</strong><br><span class="muted">{{ x[lang] }}</span></div></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="card cv-section">
+    <h2>{{ h_ref }}</h2>
+    <p>{{ cv.referee[lang] }}</p>
+  </div>
+  <div class="card cv-section">
+    <h2>{{ h_lang }}</h2>
+    <p>{{ cv.languages[lang] }}</p>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+{%- comment -%} Kullanım: önce  assign pub_group = "first"  sonra include {%- endcomment -%}
+<ol class="pub-list">
+  {%- for p in site.data.publications %}
+  {%- if p.group == pub_group %}
+  <li>
+    <div class="pub-title">
+      {%- if p.ads %}
+      <a href="https://ui.adsabs.harvard.edu/abs/{{ p.ads | replace: '&', '%26' }}/abstract" target="_blank" rel="noopener">{{ p.title }}</a>
+      {%- else %}{{ p.title }}{% endif %}
+    </div>
+    <div class="pub-authors">{{ p.authors | replace: "Filiz Ak, N.", "<strong>Filiz Ak, N.</strong>" }}</div>
+    <div class="pub-venue">{{ p.venue }} ({{ p.year }})</div>
+  </li>
+  {%- endif %}
+  {%- endfor %}
+</ol>

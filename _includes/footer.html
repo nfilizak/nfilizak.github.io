@@ -1,0 +1,23 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-name">{{ site.title }}</p>
+      <p>{{ t.department }}<br>{{ t.university }}, {{ t.city }}</p>
+    </div>
+    <div>
+      <p class="footer-label">{{ t.email }}</p>
+      <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+    </div>
+    <div>
+      <p class="footer-label">{{ t.profiles }}</p>
+      {% include profile-links.html %}
+    </div>
+    <div>
+      <p class="footer-label">{{ t.group_label }}</p>
+      <p><a href="{{ site.group.url }}" target="_blank" rel="noopener">{{ site.group.name }} ↗</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© {{ site.time | date: "%Y" }} {{ site.title }}</p>
+  </div>
+</footer>

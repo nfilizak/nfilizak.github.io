@@ -1,0 +1,17 @@
+{%- comment -%} Kullanım: önce  assign news_limit = 3  sonra include {%- endcomment -%}
+<div class="news-list">
+  {%- for n in site.data.news limit: news_limit %}
+  {%- assign nl = n[lang] %}
+  <article class="card news-item">
+    <div class="news-date"><time datetime="{{ n.date }}">{{ nl.when }}</time></div>
+    <div>
+      <h3>{{ nl.title }}</h3>
+      <p>{{ nl.text }}</p>
+      {%- if nl.link %}
+      {%- assign first = nl.link | slice: 0 %}
+      <p><a href="{% if first == '/' %}{{ nl.link | relative_url }}{% else %}{{ nl.link }}{% endif %}">{{ t.read_more }} →</a></p>
+      {%- endif %}
+    </div>
+  </article>
+  {%- endfor %}
+</div>

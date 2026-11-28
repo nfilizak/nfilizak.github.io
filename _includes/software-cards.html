@@ -1,0 +1,17 @@
+<div class="grid grid-2">
+  {%- for s in site.data.software %}
+  {%- if s.url %}<a class="card" href="{{ s.url }}" target="_blank" rel="noopener">{% else %}<div class="card">{% endif %}
+    {%- if s.by %}<span class="badge">{{ s.by }}</span>{% endif %}
+    <h3>{{ s.name }}</h3>
+    <p>{{ s[lang] }}</p>
+    {%- if s.tags %}
+    <div class="tags">{% for tag in s.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div>
+    {%- endif %}
+  {%- if s.url %}
+    <span class="card-link">{{ t.read_more }} ↗</span>
+  </a>
+  {%- else %}
+  </div>
+  {%- endif %}
+  {%- endfor %}
+</div>
