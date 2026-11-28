@@ -39,8 +39,8 @@ defaults:
       path: ""
     values:
       layout: "default"
-      lang: "tr"
-  - scope:
-      path: "en"
-    values:
       lang: "en"
+  - scope:
+      path: "tr"
+    values:
+      lang: "tr"

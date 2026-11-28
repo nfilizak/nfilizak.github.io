@@ -1,33 +1,47 @@
 ---
 title: Teaching
-permalink: /en/teaching/
-alt: /egitim/
 description: "Courses, educational material for students and educational projects such as PROJECT ORBIT by Dr. Nurten Filiz Ak."
+permalink: /teaching/
+alt: /tr/egitim/
 ---
 {%- assign lang = "en" -%}{%- assign t = site.data.ui[lang] -%}
 
 <section class="page-head">
   <div class="container">
-    <h1>Teaching &amp; students</h1>
+    <h1>Teaching &amp; learning</h1>
     <p>
-      I enjoy teaching astrophysics, machine learning, scientific programming and astrostatistics.
-      I believe open knowledge, reproducible research and collaborative learning are essential for
-      the future of science. Material and projects for students will be collected on this page.
+      I enjoy teaching astrophysics, astrostatistics, machine learning and scientific programming,
+      and I believe open knowledge and learning by doing are essential for the future of science.
+      Here students can learn statistics, data visualisation and machine learning on <strong>real
+      astronomical data</strong>, and explore space through games.
     </p>
+    <div class="button-group">
+      <a class="btn btn-primary" href="#learn">Learning modules</a>
+      <a class="btn btn-secondary" href="#games">Games</a>
+      <a class="btn btn-secondary" href="#courses">Courses</a>
+    </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="learn">
   <div class="container">
-    <h2 class="section-title">Educational projects</h2>
-    <p class="section-text">Projects that let high school and university students learn astronomy by playing and experimenting.</p>
+    <h2 class="section-title">Learning modules</h2>
+    <p class="section-text">Jupyter notebooks that query real survey data (SDSS, Gaia, TESS) live. Open them in Google Colab and run them in your browser — no installation needed.</p>
+    {% include learn-modules.html %}
+  </div>
+</section>
+
+<section class="section" id="games">
+  <div class="container">
+    <h2 class="section-title">Games</h2>
+    <p class="section-text">Learn space science and engineering by playing.</p>
     {% include project-cards.html %}
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h2 class="section-title">Courses</h2>
+    <h2 class="section-title" id="courses">Courses</h2>
     <p class="section-text">Courses I teach at the Department of Astronomy and Space Sciences, Erciyes University (course names are translated from Turkish).</p>
     {% include courses.html %}
   </div>

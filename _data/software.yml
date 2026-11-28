@@ -3,6 +3,13 @@
 # "by" alanı: yazılımı geliştiren kişi/grup (isteğe bağlı)
 # "url" isteğe bağlı; yoksa kart bağlantısız görünür
 
+- name: "astro-python"
+  url: "https://github.com/nfilizak/astro-python"
+  by: "GitHub · MIT"
+  tags: ["Python", "SDSS", "Gaia", "Jupyter"]
+  tr: "Astronomi verisiyle Python: SDSS tayfı indirme, SDSS SQL sorgusu, Gaia ile küme HR diyagramı gibi kısa örnek betikler ve gerçek veriyle ders defterleri."
+  en: "Python with astronomical data: short example scripts (downloading SDSS spectra, SDSS SQL queries, Gaia cluster HR diagrams) and lesson notebooks with real data."
+
 - name: "Syntriod"
   by: "Barbaros, Ak & Filiz Ak · PASP 2026"
   tags: ["Python", "Radial velocity", "Binary stars"]

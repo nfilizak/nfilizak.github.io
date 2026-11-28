@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-{%- assign lang = page.lang | default: "tr" -%}
+{%- assign lang = page.lang | default: "en" -%}
 {%- assign t = site.data.ui[lang] -%}
 <html lang="{{ lang }}">
 <head>
@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: t.description }}">
-  <meta name="author" content="{{ site.author.name }}">
+  <meta name="author" content="{{ site.title }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {%- if page.alt %}
   <link rel="alternate" hreflang="{% if lang == 'tr' %}en{% else %}tr{% endif %}" href="{{ page.alt | absolute_url }}">

@@ -1,0 +1,94 @@
+# Öğrenme modülleri — gerçek veriyle Python dersleri
+# Defterler: https://github.com/nfilizak/astro-python (lessons/ klasörü)
+#
+# Yeni ders eklemek için "lessons" listesine bir blok ekleyin.
+#   status: live  → Colab ve GitHub düğmeleri görünür
+#   status: soon  → "Yakında" etiketiyle listelenir
+#   notebook: astro-python deposundaki defterin yolu
+
+repo: "nfilizak/astro-python"
+
+tracks:
+  - id: stats
+    icon: "📊"
+    tr: { title: "İstatistik", text: "Ölçüm hataları, dağılımlar, model uydurma ve Bayesçi çıkarım — gerçek gözlem verisiyle." }
+    en: { title: "Statistics", text: "Measurement errors, distributions, model fitting and Bayesian inference — with real observations." }
+  - id: viz
+    icon: "🎨"
+    tr: { title: "Veri görselleştirme", text: "Bilimsel grafiğin ilkeleri: HR diyagramlarından gökyüzü haritalarına." }
+    en: { title: "Data visualisation", text: "Principles of scientific plotting: from HR diagrams to sky maps." }
+  - id: ml
+    icon: "🤖"
+    tr: { title: "Makine öğrenmesi", text: "Sınıflandırma, regresyon, kümeleme ve sinir ağları — SDSS, Gaia ve TESS verileriyle." }
+    en: { title: "Machine learning", text: "Classification, regression, clustering and neural networks — with SDSS, Gaia and TESS data." }
+
+lessons:
+  - track: stats
+    n: 1
+    status: live
+    notebook: "lessons/istatistik/01_hatalar_ve_dagilimlar.ipynb"
+    data: "SDSS DR17"
+    tr: { title: "Ölçüm hataları ve dağılımlar", text: "Betimsel istatistik, Poisson gürültüsü, hata yayılımı, Gauss dağılımı, ağırlıklı ortalama ve sigma kırpma." }
+    en: { title: "Measurement errors and distributions", text: "Descriptive statistics, Poisson noise, error propagation, the Gaussian, weighted means and sigma clipping." }
+  - track: stats
+    n: 2
+    status: soon
+    data: "SDSS"
+    tr: { title: "Model uydurma ve χ²" }
+    en: { title: "Model fitting and χ²" }
+  - track: stats
+    n: 3
+    status: soon
+    tr: { title: "Bootstrap ve belirsizlik kestirimi" }
+    en: { title: "Bootstrap and uncertainty estimation" }
+  - track: stats
+    n: 4
+    status: soon
+    data: "APOGEE"
+    tr: { title: "Bayesçi çıkarım ve MCMC: çift yıldız dikine hız eğrisi" }
+    en: { title: "Bayesian inference and MCMC: a binary-star radial velocity curve" }
+  - track: viz
+    n: 1
+    status: soon
+    data: "Gaia DR3"
+    tr: { title: "Matplotlib temelleri: Gaia HR diyagramı" }
+    en: { title: "Matplotlib basics: the Gaia HR diagram" }
+  - track: viz
+    n: 2
+    status: soon
+    tr: { title: "İyi grafik ilkeleri: renk, ölçek, hata çubukları" }
+    en: { title: "Good plotting practice: colour, scale, error bars" }
+  - track: viz
+    n: 3
+    status: soon
+    tr: { title: "Gökyüzü haritaları ve etkileşimli grafikler" }
+    en: { title: "Sky maps and interactive plots" }
+  - track: ml
+    n: 1
+    status: soon
+    data: "SDSS"
+    tr: { title: "Yıldız, galaksi, kuazar: sınıflandırma" }
+    en: { title: "Stars, galaxies, quasars: classification" }
+  - track: ml
+    n: 2
+    status: soon
+    data: "SDSS"
+    tr: { title: "Kuazarlarda fotometrik kırmızıya kayma (regresyon)" }
+    en: { title: "Photometric redshifts of quasars (regression)" }
+  - track: ml
+    n: 3
+    status: soon
+    data: "Gaia DR3"
+    tr: { title: "Kümeleme ve anomali tespiti" }
+    en: { title: "Clustering and anomaly detection" }
+  - track: ml
+    n: 4
+    status: soon
+    data: "TESS"
+    tr: { title: "Işık eğrisi sınıflandırma" }
+    en: { title: "Light-curve classification" }
+  - track: ml
+    n: 5
+    status: soon
+    tr: { title: "Yapay sinir ağlarına giriş" }
+    en: { title: "Introduction to neural networks" }

@@ -1,7 +1,8 @@
 ---
-alt: /en/
+permalink: /
+alt: /tr/
 ---
-{%- assign lang = "tr" -%}{%- assign t = site.data.ui[lang] -%}
+{%- assign lang = "en" -%}{%- assign t = site.data.ui[lang] -%}
 
 <section class="hero">
   <div class="container hero-inner">
@@ -9,20 +10,20 @@ alt: /en/
       <h1>Dr. Nurten Filiz Ak</h1>
       <p class="hero-role">{{ t.role }}</p>
       <p>
-        Süper kütleli kara deliklerin nasıl büyüdüğünü, çevreleriyle nasıl etkileştiğini ve
-        galaksilerin evrimini nasıl etkilediğini araştırıyorum. Çok dalgaboylu gözlemleri,
-        istatistiksel yöntemleri ve bilimsel yazılımı bir araya getirerek aktif galaksi
-        çekirdeklerindeki fiziksel süreçleri inceliyorum.
+        My research aims to understand how supermassive black holes grow, interact with their
+        environments and influence galaxy evolution. By combining multi-wavelength observations,
+        statistical methods and scientific software, I investigate the physical processes that
+        govern Active Galactic Nuclei.
       </p>
       <p class="hero-affil">{{ t.title_academic }} · {{ t.department }}, {{ t.university }}</p>
       <div class="button-group">
-        <a href="{{ '/arastirma/' | relative_url }}" class="btn btn-primary">Araştırmalarım</a>
-        <a href="{{ '/egitim/' | relative_url }}" class="btn btn-secondary">Öğrenciler için</a>
+        <a href="{{ '/research/' | relative_url }}" class="btn btn-primary">My research</a>
+        <a href="{{ '/teaching/' | relative_url }}" class="btn btn-secondary">For students</a>
         <a href="{{ site.group.url }}" class="btn btn-secondary" target="_blank" rel="noopener">{{ site.group.name }} ↗</a>
       </div>
     </div>
     <div class="hero-photo">
-      <img src="{{ '/assets/images/nfa-640.jpg' | relative_url }}" alt="Nurten Filiz Ak" width="300" height="300">
+      <img src="{{ '/assets/images/nfa-640.jpg' | relative_url }}" alt="Dr. Nurten Filiz Ak" width="300" height="300">
     </div>
   </div>
 </section>
@@ -32,55 +33,55 @@ alt: /en/
     <div class="stats">
       <div class="card stat">
         <div class="stat-number">53</div>
-        <div class="stat-label">Yayın</div>
-        <p>31'i Web of Science kapsamında; aktif galaksi çekirdekleri, kuazar rüzgârları ve çift yıldızlar.</p>
+        <div class="stat-label">Publications</div>
+        <p>31 indexed in Web of Science; active galactic nuclei, quasar winds and binary stars.</p>
       </div>
       <div class="card stat">
         <div class="stat-number">21</div>
-        <div class="stat-label">h-indeksi</div>
-        <p>Web of Science ve Scopus verilerine göre.</p>
+        <div class="stat-label">h-index</div>
+        <p>According to Web of Science and Scopus.</p>
       </div>
       <div class="card stat">
-        <div class="stat-number">7.900+</div>
-        <div class="stat-label">Atıf</div>
-        <p>Web of Science'ta; SDSS iş birliği yayınları dahil.</p>
+        <div class="stat-number">7,900+</div>
+        <div class="stat-label">Citations</div>
+        <p>In Web of Science, including SDSS collaboration papers.</p>
       </div>
       <div class="card stat">
         <div class="stat-number">8+</div>
-        <div class="stat-label">Danışmanlık</div>
-        <p>Lisans ve lisansüstü öğrenciler; tamamlanmış yüksek lisans tezleri dahil.</p>
+        <div class="stat-label">Students supervised</div>
+        <p>Undergraduate and graduate students, including completed MSc theses.</p>
       </div>
     </div>
-    <p class="note">Kaynak: <a href="{{ site.author.avesis }}" target="_blank" rel="noopener">AVESİS</a> (Web of Science, Scopus), Kasım 2026.</p>
+    <p class="note">Source: <a href="{{ site.author.avesis }}" target="_blank" rel="noopener">AVESİS</a> (Web of Science, Scopus), November 2026.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h2 class="section-title">Bu sayfada neler var?</h2>
+    <h2 class="section-title">On this site</h2>
     <div class="grid grid-4">
-      <a class="card" href="{{ '/arastirma/' | relative_url }}">
+      <a class="card" href="{{ '/research/' | relative_url }}">
         <div class="card-icon" aria-hidden="true">🌌</div>
-        <h3>Araştırma</h3>
-        <p>Aktif galaksi çekirdekleri, astroistatistik, makine öğrenmesi ve çift yıldızlar.</p>
-        <span class="card-link">Araştırma alanları →</span>
+        <h3>Research</h3>
+        <p>Active galactic nuclei, astrostatistics, machine learning and binary stars.</p>
+        <span class="card-link">Research areas →</span>
       </a>
-      <a class="card" href="{{ '/yayinlar/' | relative_url }}">
+      <a class="card" href="{{ '/publications/' | relative_url }}">
         <div class="card-icon" aria-hidden="true">📄</div>
-        <h3>Yayınlar</h3>
-        <p>Seçilmiş makaleler ile ADS, Google Scholar ve ORCID üzerindeki tam listeler.</p>
-        <span class="card-link">Yayın listesi →</span>
+        <h3>Publications</h3>
+        <p>Selected papers, plus full lists on ADS, Google Scholar and ORCID.</p>
+        <span class="card-link">Publication list →</span>
       </a>
-      <a class="card" href="{{ '/egitim/' | relative_url }}">
+      <a class="card" href="{{ '/teaching/' | relative_url }}">
         <div class="card-icon" aria-hidden="true">🎓</div>
-        <h3>Eğitim ve öğrenciler</h3>
-        <p>Dersler, öğrenci materyalleri ve PROJECT ORBIT gibi eğitsel projeler.</p>
-        <span class="card-link">Eğitim sayfası →</span>
+        <h3>Teaching &amp; students</h3>
+        <p>Courses, student material and educational projects such as PROJECT ORBIT.</p>
+        <span class="card-link">Teaching page →</span>
       </a>
       <a class="card" href="{{ site.group.url }}" target="_blank" rel="noopener">
         <div class="card-icon" aria-hidden="true">🛰️</div>
-        <h3>AGNverse araştırma grubu</h3>
-        <p>Erciyes Üniversitesi Aktif Galaksi Araştırma Grubu: ekip, projeler ve araştırma fırsatları.</p>
+        <h3>AGNverse research group</h3>
+        <p>The Active Galactic Nuclei Research Group at Erciyes University: team, projects and research opportunities.</p>
         <span class="card-link">agnverse.github.io ↗</span>
       </a>
     </div>
@@ -89,17 +90,17 @@ alt: /en/
 
 <section class="section">
   <div class="container">
-    <h2 class="section-title">Son haberler</h2>
+    <h2 class="section-title">Latest news</h2>
     {%- assign news_limit = 3 %}
     {% include news-list.html %}
-    <p class="note"><a href="{{ '/haberler/' | relative_url }}">{{ t.all_news }} →</a></p>
+    <p class="note"><a href="{{ '/news/' | relative_url }}">{{ t.all_news }} →</a></p>
   </div>
 </section>
 
-<section class="section" id="iletisim">
+<section class="section" id="contact">
   <div class="container">
-    <h2 class="section-title">İletişim</h2>
-    <p class="section-text">Ortak çalışma önerileri, öğrenci başvuruları ve bilimsel tartışmalar için bana yazabilirsiniz.</p>
+    <h2 class="section-title">Contact</h2>
+    <p class="section-text">I welcome collaborations, student inquiries and research discussions.</p>
     <div class="card contact-card">
       <div>
         <h3>{{ t.email }}</h3>

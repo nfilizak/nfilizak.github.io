@@ -271,3 +271,32 @@ a.card .card-link { color: var(--accent); font-weight: 600; margin-top: 12px; di
 }
 .grid .timeline li { grid-template-columns: 96px 1fr; }
 @media (max-width: 760px) { .grid .timeline li { grid-template-columns: 1fr; } }
+
+/* ---------- Dil düğmesi (menüden ayrı) ---------- */
+.navbar { gap: 16px; }
+.site-nav { margin-left: auto; }
+.header-actions { display: flex; align-items: center; gap: 6px; }
+.lang-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 14px; border-radius: 999px;
+  border: 1.5px solid var(--accent); color: var(--accent);
+  font-weight: 700; font-size: .85rem; letter-spacing: .04em; text-decoration: none;
+  transition: background .2s, color .2s;
+}
+.lang-btn:hover { background: var(--accent); color: #fff; }
+
+/* ---------- Öğrenme modülleri ---------- */
+.tracks { align-items: start; }
+.lesson-list { list-style: none; margin-top: 14px; border-top: 1px solid var(--border); }
+.lesson { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.lesson:last-child { border-bottom: 0; }
+.lesson-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 2px; }
+.lesson-head .badge { margin-bottom: 0; }
+.lesson-n { font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); }
+.lesson-title { font-weight: 600; color: var(--primary); line-height: 1.4; }
+.lesson.is-soon .lesson-title { color: var(--muted); font-weight: 500; }
+.lesson-text { font-size: .92rem; color: var(--muted); margin-top: 4px; }
+.lesson-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; font-size: .92rem; font-weight: 600; }
+.lesson-links a { text-decoration: none; }
+.lesson-links a:hover { text-decoration: underline; }
+.section-lead { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; }

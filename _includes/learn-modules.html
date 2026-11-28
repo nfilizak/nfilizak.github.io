@@ -1,0 +1,37 @@
+{%- assign L = site.data.lessons -%}
+{%- if lang == "en" -%}
+  {%- assign s_lesson = "Lesson" -%}{%- assign s_open = "Open in Colab" -%}{%- assign s_view = "View on GitHub" -%}{%- assign s_note = "Lessons are currently in Turkish; English versions will follow." -%}
+{%- else -%}
+  {%- assign s_lesson = "Ders" -%}{%- assign s_open = "Colab'da aç" -%}{%- assign s_view = "GitHub'da gör" -%}{%- assign s_note = "" -%}
+{%- endif %}
+{%- if s_note != "" %}<p class="note">{{ s_note }}</p>{% endif %}
+<div class="grid tracks">
+  {%- for tr in L.tracks %}
+  {%- assign trl = tr[lang] %}
+  <div class="card track">
+    <div class="card-icon" aria-hidden="true">{{ tr.icon }}</div>
+    <h3>{{ trl.title }}</h3>
+    <p>{{ trl.text }}</p>
+    <ol class="lesson-list">
+      {%- for ls in L.lessons %}{% if ls.track == tr.id %}
+      {%- assign lsl = ls[lang] %}
+      <li class="lesson {% if ls.status == 'live' %}is-live{% else %}is-soon{% endif %}">
+        <div class="lesson-head">
+          <span class="lesson-n">{{ s_lesson }} {{ ls.n }}</span>
+          {%- if ls.data %}<span class="tag">{{ ls.data }}</span>{% endif %}
+          {%- if ls.status != "live" %}<span class="badge badge-soon">{{ t.soon }}</span>{% endif %}
+        </div>
+        <div class="lesson-title">{{ lsl.title }}</div>
+        {%- if lsl.text %}<div class="lesson-text">{{ lsl.text }}</div>{% endif %}
+        {%- if ls.status == "live" %}
+        <div class="lesson-links">
+          <a href="https://colab.research.google.com/github/{{ L.repo }}/blob/main/{{ ls.notebook }}" target="_blank" rel="noopener">▶ {{ s_open }}</a>
+          <a href="https://github.com/{{ L.repo }}/blob/main/{{ ls.notebook }}" target="_blank" rel="noopener">{{ s_view }} ↗</a>
+        </div>
+        {%- endif %}
+      </li>
+      {%- endif %}{% endfor %}
+    </ol>
+  </div>
+  {%- endfor %}
+</div>

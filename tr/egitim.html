@@ -1,0 +1,65 @@
+---
+title: Eğitim
+description: "Dr. Nurten Filiz Ak'ın dersleri, öğrencilere yönelik eğitim materyalleri ve PROJECT ORBIT gibi eğitsel projeler."
+permalink: /tr/egitim/
+alt: /teaching/
+---
+{%- assign lang = "tr" -%}{%- assign t = site.data.ui[lang] -%}
+
+<section class="page-head">
+  <div class="container">
+    <h1>Eğitim ve öğrenme</h1>
+    <p>
+      Astrofizik, astroistatistik, makine öğrenmesi ve bilimsel programlama öğretmeyi seviyorum;
+      açık bilginin ve yaparak öğrenmenin bilimin geleceği için vazgeçilmez olduğuna inanıyorum.
+      Burada öğrenciler istatistiği, veri görselleştirmeyi ve makine öğrenmesini <strong>gerçek
+      astronomi verisiyle</strong> öğrenebilir, oyunlarla uzayı keşfedebilir.
+    </p>
+    <div class="button-group">
+      <a class="btn btn-primary" href="#learn">Öğrenme modülleri</a>
+      <a class="btn btn-secondary" href="#games">Oyunlar</a>
+      <a class="btn btn-secondary" href="#courses">Dersler</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="learn">
+  <div class="container">
+    <h2 class="section-title">Öğrenme modülleri</h2>
+    <p class="section-text">Gerçek gökyüzü taraması verilerini (SDSS, Gaia, TESS) canlı olarak çeken Jupyter defterleri. Google Colab'da açıp hiçbir kurulum yapmadan tarayıcınızda çalıştırabilirsiniz.</p>
+    {% include learn-modules.html %}
+  </div>
+</section>
+
+<section class="section" id="games">
+  <div class="container">
+    <h2 class="section-title">Oyunlar</h2>
+    <p class="section-text">Uzay bilimini ve mühendisliğini oynayarak öğrenin.</p>
+    {% include project-cards.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title" id="courses">Dersler</h2>
+    <p class="section-text">Erciyes Üniversitesi Astronomi ve Uzay Bilimleri Bölümü'nde verdiğim dersler.</p>
+    {% include courses.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Öğrenci danışmanlığı</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Tamamlanan yüksek lisans tezleri</h3>
+        {% include theses.html %}
+      </div>
+      <a class="card" href="{{ site.group.url }}" target="_blank" rel="noopener">
+        <h3>Araştırmaya katılmak ister misiniz?</h3>
+        <p>{{ site.group.name }} grubu lisans ve lisansüstü öğrencilerle ortak projelere açık. Ayrıntılar grup sayfasında.</p>
+        <span class="card-link">Araştırma fırsatları ↗</span>
+      </a>
+    </div>
+  </div>
+</section>

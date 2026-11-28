@@ -26,13 +26,13 @@ tr:
   not_found_text: "Aradığınız sayfa taşınmış ya da hiç var olmamış olabilir."
   back_home: "Ana sayfaya dön"
   nav:
-    - { title: "Ana Sayfa",  url: "/" }
-    - { title: "Araştırma",  url: "/arastirma/" }
-    - { title: "Yayınlar",   url: "/yayinlar/" }
-    - { title: "Yazılım",    url: "/yazilim/" }
-    - { title: "Eğitim",     url: "/egitim/" }
-    - { title: "Haberler",   url: "/haberler/" }
-    - { title: "Özgeçmiş",   url: "/ozgecmis/" }
+    - { title: "Ana Sayfa",  url: "/tr/" }
+    - { title: "Araştırma",  url: "/tr/arastirma/" }
+    - { title: "Yayınlar",   url: "/tr/yayinlar/" }
+    - { title: "Yazılım",    url: "/tr/yazilim/" }
+    - { title: "Eğitim",     url: "/tr/egitim/" }
+    - { title: "Haberler",   url: "/tr/haberler/" }
+    - { title: "Özgeçmiş",   url: "/tr/ozgecmis/" }
 
 en:
   title_academic: "Assistant Professor"
@@ -61,10 +61,10 @@ en:
   not_found_text: "The page you are looking for may have moved or never existed."
   back_home: "Back to home"
   nav:
-    - { title: "Home",         url: "/en/" }
-    - { title: "Research",     url: "/en/research/" }
-    - { title: "Publications", url: "/en/publications/" }
-    - { title: "Software",     url: "/en/software/" }
-    - { title: "Teaching",     url: "/en/teaching/" }
-    - { title: "News",         url: "/en/news/" }
-    - { title: "CV",           url: "/en/cv/" }
+    - { title: "Home",         url: "/" }
+    - { title: "Research",     url: "/research/" }
+    - { title: "Publications", url: "/publications/" }
+    - { title: "Software",     url: "/software/" }
+    - { title: "Teaching",     url: "/teaching/" }
+    - { title: "News",         url: "/news/" }
+    - { title: "CV",           url: "/cv/" }
